@@ -2,7 +2,13 @@
 var T={
 en:{
   'title.home':'IQI ACE VP Team | Real Estate Leadership & Business Growth in Malaysia',
+  'title.projects':'Projects & Divisions | IQI ACE VP Team',
   'title.team':'Team Members | IQI ACE VP Team — Leadership & Growth Pathway',
+  'title.calculator':'Financing Calculator | IQI ACE VP Team',
+  'title.careers':'Careers | IQI ACE VP Team — Build Your Real Estate Career',
+  'title.locations':'Locations & Regional Expansion | IQI ACE VP Team',
+  'title.faq':'FAQ | IQI ACE VP Team',
+  'title.contact':'Contact Us | IQI ACE VP Team',
   'nav.home':'Home',
   'nav.projects':'Projects',
   'nav.team':'Team Members',
@@ -102,7 +108,13 @@ en:{
 },
 ms:{
   'title.home':'IQI ACE VP Team | Kepimpinan Hartanah & Pertumbuhan Perniagaan di Malaysia',
+  'title.projects':'Projek & Bahagian | IQI ACE VP Team',
   'title.team':'Ahli Pasukan | IQI ACE VP Team — Kepimpinan & Laluan Kerjaya',
+  'title.calculator':'Kalkulator Pembiayaan | IQI ACE VP Team',
+  'title.careers':'Kerjaya | IQI ACE VP Team — Bina Kerjaya Hartanah Anda',
+  'title.locations':'Lokasi & Pengembangan Serantau | IQI ACE VP Team',
+  'title.faq':'Soalan Lazim | IQI ACE VP Team',
+  'title.contact':'Hubungi Kami | IQI ACE VP Team',
   'nav.home':'Utama',
   'nav.projects':'Projek',
   'nav.team':'Ahli Pasukan',
@@ -207,7 +219,7 @@ function applyLang(lang){
   var dict=T[lang]||T.en;
   d.documentElement.lang=lang==='ms'?'ms':'en';
   try{localStorage.setItem('iqi_lang',lang);}catch(e){}
-  var pk=d.body.getAttribute('data-page')==='team'?'title.team':'title.home';
+  var pg=d.body.getAttribute('data-page')||'home',pk='title.'+pg;
   if(dict[pk])d.title=dict[pk];
   [].forEach.call(d.querySelectorAll('[data-i18n]'),function(el){
     var k=el.getAttribute('data-i18n');
