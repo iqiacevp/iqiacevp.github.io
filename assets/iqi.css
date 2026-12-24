@@ -76,8 +76,10 @@ footer{background:#071528;color:#a9bddb;padding:60px 0 28px}footer .cols{display
 .page-hero .wrap{display:block;padding:74px 0 88px;max-width:800px;text-align:center}.page-hero p.lead{margin:18px auto 0;max-width:620px}
 .leaders{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .leader{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:28px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--sh);align-items:start;transition:.25s}
+.leader-featured{max-width:780px;margin:0 auto 28px}
 .leader:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:transparent}
 .leader .photo{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.leader .photo.blank{background:linear-gradient(160deg,#f6f8fc,#edf2f8);border:1.5px dashed #cfd9e8}
 .leader .photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
 .role-tag{display:inline-block;padding:.28rem .75rem;border-radius:999px;background:#fdecec;color:var(--red);font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
 .leader h3{font-size:1.45rem;margin-bottom:10px}.leader p{margin:0;color:var(--mut);font-size:.93rem}
