@@ -1,7 +1,7 @@
 (function(){
 var T={
 en:{
-  'title.home':'IQI ACE VP Team | Buy, Sell, Rent and Build a Property Career in Malaysia',
+  'title.home':'IQI ACE VP Team | Real Estate Leadership & Business Growth in Malaysia',
   'title.team':'Team Members | IQI ACE VP Team — Leadership & Growth Pathway',
   'nav.services':'Services',
   'nav.team':'Team Members',
@@ -10,9 +10,9 @@ en:{
   'nav.locations':'Locations',
   'nav.faq':'FAQ',
   'nav.cta':'Talk to an agent',
-  'hero.h1':'Property, handled by people who <em>close</em>.',
-  'hero.lead':'Buy, sell, or rent with <b>IQI ACE VP Team</b>, a rapidly expanding real estate team under Team IQI ACE (IQI Realty Sdn. Bhd.), or build a rewarding career in Malaysian real estate with structured mentorship, modern tools, and hands-on leadership.',
-  'hero.cta1':'Explore Properties',
+  'hero.h1':'Leadership that builds <em>lasting</em> growth.',
+  'hero.lead':'<b>IQI ACE VP Team</b> is a fast-growing real estate leadership organisation under Team IQI ACE (IQI Realty Sdn. Bhd.). We empower ambitious professionals to scale their property business through structured mentorship, strategic corporate backing, modern technology, and hands-on leadership across Malaysia.',
+  'hero.cta1':'Meet Our Leaders',
   'hero.cta2':'Join Our Team',
   'quick.h3':'What would you like to do?',
   'quick.p':'Pick one and an agent will get back to you.',
@@ -97,7 +97,7 @@ en:{
   'tm.cta1':'WhatsApp Our Team →','tm.cta2':'Explore Career Path'
 },
 ms:{
-  'title.home':'IQI ACE VP Team | Beli, Jual, Sewa & Bina Kerjaya Hartanah di Malaysia',
+  'title.home':'IQI ACE VP Team | Kepimpinan Hartanah & Pertumbuhan Perniagaan di Malaysia',
   'title.team':'Ahli Pasukan | IQI ACE VP Team — Kepimpinan & Laluan Kerjaya',
   'nav.services':'Perkhidmatan',
   'nav.team':'Ahli Pasukan',
@@ -106,9 +106,9 @@ ms:{
   'nav.locations':'Lokasi',
   'nav.faq':'Soalan Lazim',
   'nav.cta':'Hubungi Ejen',
-  'hero.h1':'Urusan hartanah dikendalikan oleh mereka yang <em>berjaya menutup jualan</em>.',
-  'hero.lead':'Beli, jual atau sewa bersama <b>IQI ACE VP Team</b>, pasukan hartanah yang berkembang pesat di bawah Team IQI ACE (IQI Realty Sdn. Bhd.), atau bina kerjaya hartanah yang lumayan di Malaysia dengan bimbingan berstruktur, sistem moden dan kepimpinan turun padang.',
-  'hero.cta1':'Terokai Hartanah',
+  'hero.h1':'Kepimpinan yang membina pertumbuhan <em>berkekalan</em>.',
+  'hero.lead':'<b>IQI ACE VP Team</b> ialah organisasi kepimpinan hartanah yang berkembang pesat di bawah Team IQI ACE (IQI Realty Sdn. Bhd.). Kami memperkasakan profesional berwawasan untuk mengembangkan perniagaan hartanah mereka melalui bimbingan berstruktur, sokongan korporat strategik, teknologi moden dan kepimpinan turun padang di seluruh Malaysia.',
+  'hero.cta1':'Kenali Pemimpin Kami',
   'hero.cta2':'Sertai Pasukan Kami',
   'quick.h3':'Apakah yang anda ingin lakukan?',
   'quick.p':'Pilih satu pilihan dan ejen kami akan menghubungi anda.',
