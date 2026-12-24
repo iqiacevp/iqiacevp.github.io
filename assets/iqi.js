@@ -1,4 +1,5 @@
 (function(){var d=document;
+if(location.pathname==='/index.html'&&history.replaceState)history.replaceState(null,'','/'+location.search+location.hash);
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12}):null;
 [].forEach.call(d.querySelectorAll('.rev'),function(e,i){e.style.transitionDelay=(i%3)*70+'ms';io?io.observe(e):e.classList.add('in');});
 var dr=d.getElementById('drawer');function op(o){dr.classList.toggle('open',o);d.body.style.overflow=o?'hidden':'';}
