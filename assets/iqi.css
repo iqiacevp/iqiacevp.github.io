@@ -70,3 +70,5 @@ footer{background:#071528;color:#a9bddb;padding:60px 0 28px}footer .cols{display
 @media (max-width:820px){.menu,.nav .btn-red{display:none}.burger{display:block}.topbar .wrap>div:last-child{display:none}.sec{padding:64px 0}.mcta{display:flex}body{padding-bottom:70px}}
 @media (max-width:620px){.grid3,.steps,.grid4,.two{grid-template-columns:1fr}.trust .wrap{grid-template-columns:1fr}.calc form,.res,.form{padding:22px}.cta .btn{flex:1 1 100%}footer .cols{grid-template-columns:1fr}.hero .wrap{padding:44px 0 80px}.copy{flex-direction:column}.scam .wrap{align-items:flex-start}.card-dark{padding:26px}}
 @media (max-width:380px){.qgrid{grid-template-columns:1fr}}
+
+.logo img{height:44px;width:auto}.drawer .top img{height:40px}footer img.flogo{height:56px;background:#fff;border-radius:14px;padding:6px 10px;margin-bottom:16px}@media (max-width:820px){.logo img{height:38px}}@media (max-width:380px){.logo img{height:32px}}
