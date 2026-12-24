@@ -3,6 +3,7 @@ var T={
 en:{
   'title.home':'IQI ACE VP Team | Real Estate Leadership & Business Growth in Malaysia',
   'title.team':'Team Members | IQI ACE VP Team — Leadership & Growth Pathway',
+  'nav.home':'Home',
   'nav.services':'Services',
   'nav.team':'Team Members',
   'nav.calc':'Calculator',
@@ -99,6 +100,7 @@ en:{
 ms:{
   'title.home':'IQI ACE VP Team | Kepimpinan Hartanah & Pertumbuhan Perniagaan di Malaysia',
   'title.team':'Ahli Pasukan | IQI ACE VP Team — Kepimpinan & Laluan Kerjaya',
+  'nav.home':'Utama',
   'nav.services':'Perkhidmatan',
   'nav.team':'Ahli Pasukan',
   'nav.calc':'Kalkulator',
