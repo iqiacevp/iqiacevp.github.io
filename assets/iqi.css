@@ -118,7 +118,10 @@ footer{background:#071528;color:#a9bddb;padding:60px 0 28px}footer .cols{display
 .leader .photo img.pos-fadzri{object-position:center top}
 .leader .photo img.pos-rafeh{object-position:50% 56%;transform:scale(1.65);transform-origin:50% 54%}
 .role-tag{display:inline-block;padding:.28rem .75rem;border-radius:999px;background:#fdecec;color:var(--red);font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
-.leader h3{font-size:1.45rem;margin-bottom:10px}.leader p{margin:0;color:var(--mut);font-size:.93rem}
+.leader h3{font-size:1.45rem;margin-bottom:8px}.leader p{margin:0;color:var(--mut);font-size:.93rem}
+.leader-mail{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:4px 12px;border-radius:999px;background:#f4f7fc;border:1px solid var(--line);color:var(--navy);font-size:.82rem;font-weight:600;text-decoration:none;transition:.2s}
+.leader-mail svg{width:14px;height:14px;color:var(--red);flex:0 0 auto}
+.leader-mail:hover{border-color:var(--red);color:var(--red);background:#fff}
 .leader blockquote{margin:14px 0 0;padding:12px 14px;border-left:3px solid var(--red);background:var(--bg);border-radius:0 12px 12px 0;font-size:.88rem;font-style:italic;color:var(--navy)}
 .ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .tier{position:relative;padding:26px 24px;border-radius:var(--r);background:#fff;border:1px solid var(--line);transition:.25s}
